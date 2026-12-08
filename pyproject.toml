@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "checkout-event-log"
+description = "Record equipment checkouts while optional log diagnostics load"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+checkout-event-log = "checkout_event_log:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["checkout_event_log"]
